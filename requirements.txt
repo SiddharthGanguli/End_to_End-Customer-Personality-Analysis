@@ -1,0 +1,13 @@
+-e.
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn 
+mlflow
+streamlit
+fastapi
+uvicorn
+pydantic
+joblib
+dvc
